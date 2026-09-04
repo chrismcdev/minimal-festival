@@ -4,7 +4,7 @@
   "description": "Basic template for a new Bootstap project.",
   "main": "Gruntfile.js",
   "devDependencies": {
-    "autoprefixer": "^6.0.3",
+    "autoprefixer": "^10.5.4",
     "bootstrap": "^4.0.0-beta.2",
     "grunt": "~0.4.5",
     "grunt-contrib-connect": "^1.0.1",
